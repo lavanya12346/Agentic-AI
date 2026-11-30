@@ -1,0 +1,48 @@
+# Day 5 – Knowledge Base, Search Tool and Agent Memory
+
+## Project
+StyleHub Fashion Store – Agentic AI Assistant
+
+## 1. Knowledge Base
+- Used ChromaDB.
+- Created a collection named `stylehub_knowledge`.
+- Stored 20 business facts as separate documents.
+
+## 2. Search Tool
+Created `search_stylehub` using LangChain tools.
+
+Topics covered:
+- Store location and working hours
+- Clothing categories and products
+- Available sizes
+- Product prices
+- Payment methods
+- Home delivery
+- Return policy
+
+## 3. Agent with Memory
+- Integrated Day 4 tools and the Day 5 search tool.
+- Used `InMemorySaver` as the checkpointer.
+- Tested separate conversation threads using different `thread_id` values.
+
+## 4. Unknown Information Test
+Tested a question about free international delivery.
+
+Expected behaviour: The assistant should not invent information that is missing from the knowledge base.
+
+## 5. Testing Results
+- Total tests: 5
+- Passed tests: Update after testing
+- Pass rate: Update after testing
+
+## Technologies Used
+- Python
+- LangChain
+- LangGraph
+- Groq
+- ChromaDB
+- Pydantic
+- Google Colab
+
+## Conclusion
+Built a StyleHub AI assistant with a business knowledge base, search tool and conversation memory.
